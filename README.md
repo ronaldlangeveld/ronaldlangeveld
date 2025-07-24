@@ -1,8 +1,8 @@
 # Hello 👋
 
-I'm a Product Engineer at Ghost 👻, building really cool open-source publishing software.
+I'm Ronald
 
-Born and raised in South Africa 🇿🇦, currently based on South Korea.
+Born and raised in South Africa 🇿🇦, currently based in South Korea.
 
 When not coding, I love capturing moments through the lens. I shoot digital and film.
 
